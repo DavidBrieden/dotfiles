@@ -38,3 +38,10 @@ hl.window_rule({
   match = { class = "^Spotify$" },
   workspace = "2",
 })
+
+-- Minecraft only on main monitor
+hl.window_rule({
+    match = { class = ".*Minecraft.*" },
+    workspace = "emptyn",
+    monitor = "DP-6",
+})
