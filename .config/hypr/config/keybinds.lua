@@ -62,6 +62,7 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 hl.bind("SUPER + mouse_down",
     hl.dsp.focus({ workspace = "m+1" })
 )
+hl.bind("SUPER + K", hl.dsp.exec_cmd("hyprctl switchxkblayout all next"))
 
 -- Multimedia keys
 -- hl.bindel("+XF86AudioRaiseVolume",  "exec, wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+")
